@@ -27,6 +27,7 @@ def test_gate_and_determinism():
     assert t1.count(".") == 1  # single sentence
     assert t1.split()[-1] == "subscription."  # pivot word last, nothing after it
     assert t1.startswith("Sorry I'm late")  # doorstep excuse speech
+    assert t1.count(" recognised ") == 1  # the doorbell knew the speaker's face
     for banned in ("traffic", "alarm", "bus", "myself", "courier"):
         assert banned not in t1.lower()
 
